@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "jp-business-systems",
+  "description": "日本の業務システム開発でハマる仕様を AI に正しく実装させるスキルパック（無料版）",
+  "owner": {
+    "name": "ogata"
+  },
+  "plugins": [
+    {
+      "name": "jp-business-lite",
+      "description": "日本の業務システム実装パック（無料版）— 和暦・元号、全角半角の正規化、祝日と営業日計算の3スキル。いずれも製品版と同一の完全版。",
+      "category": "productivity",
+      "source": "./plugins/jp-business-lite",
+      "version": "1.0.0"
+    }
+  ]
+}

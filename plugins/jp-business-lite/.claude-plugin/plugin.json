@@ -1,0 +1,9 @@
+{
+  "name": "jp-business-lite",
+  "description": "日本の業務システム実装パック (無料版)。和暦・元号変換、全角半角の正規化、営業日と祝日の計算を Claude に正しく実装させる。",
+  "version": "1.0.0",
+  "author": {
+    "name": "ogata"
+  },
+  "homepage": "https://github.com/ogataogataogata7-art/jp-business-pack"
+}
